@@ -11,7 +11,7 @@ locale                   : "en-US"
 title                    : "Lisa Tomasetto / Personal Website"
 title_separator          : "-"
 name                     : &name "Lisa Tomasetto"
-description              : &description "PhD Candidate in Seismology"
+description              : &description "Personal website of Lisa Tomasetto, Ph.D. in Seismology"
 url                      : https://lystom.github.io # the base hostname & protocol for your site e.g. "https://[your GitHub username].github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "lystom/lystom.github.io"
@@ -24,11 +24,11 @@ author:
   avatar           : "photo_recente.jpeg"
   name             : "Links and Info"
   pronouns         : "she/her"  
-  bio              : "Hi! I'm Lisa, PhD candidate in Seismology. My research interests are ocean/Earth interface and global seismology."
-  location         : "Grenoble, France"
-  employer         : "Université Grenoble Alpes"
+  bio              : "Hi! I'm Lisa, Ph.D.in Seismology. My research interests are ocean/Earth interface and global seismology."
+  location         : "Brest, France"
+  employer         : "Centre National d'Études Spatiales (CNES) - Laboratoire d'Océanographie Physique et Spatiale (LOPS)"
   uri              : # URL
-  email            : "lisa.tomasetto@univ-grenoble-alpes.fr" 
+  email            : "lisa.tomasetto@partenaire-exterieur.ifremer.fr" 
 
   # Academic websites
   arxiv            : # URL - Update with the correct link to your profile
