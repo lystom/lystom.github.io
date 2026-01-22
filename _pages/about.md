@@ -10,13 +10,12 @@ redirect_from:
 ## My bio
 ------
 
-I am a PhD candidate in Seismology at ISTerre in Grenoble, France. I am studying seismic ambient noise from oceanic sources, in particular the secondary microseismic peak. My PhD work aims at retrieving body waves from these transient sources at the global scale. 
-I am interested in ocean solid Earth interactions, ambient noise in seismology but also seismic waves as communication tools by animals.
-
+I am a postdoctoral fellow at the interface between oceanography and seismology at LOPS in Brest, France. I am studying seismic ambient noise from oceanic sources, in both primary and secondary microseismic peak. My PhD work aimed at retrieving body waves from the secondary microseismic peak transient sources at the global scale. 
+I am interested in ocean solid Earth interactions, ambient noise but also seismic waves as communication tools by animals.
 
 ### Academic email adress:
 
-lisa (dot) tomasetto (at) univ (dash) grenoble (dash) alpes (dot) fr
+lisa (dot) tomasetto (at) partenaire (dash) exterieur (dot) ifremer (dot) fr
 
 ------
 
